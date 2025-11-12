@@ -500,6 +500,10 @@ main {
     color: var(--green-d);
 }
 
+.dark-mode .dashes span {
+    color: var(--yellow);
+}
+
 .filter-buttons {
     margin-bottom: 20px;
     flex-wrap: wrap;
