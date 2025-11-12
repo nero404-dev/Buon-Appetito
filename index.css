@@ -716,6 +716,9 @@ footer .row-2 h3 {
     color: var(--red);
     margin: 20px 0;
     border-bottom: 1px solid var(--yellow);
+    padding-bottom: 5px;
+    font-family: var(--font-fam-3);
+    font-size: 26px;
 }
 
 footer .row-2 .col-3 p {
